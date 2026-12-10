@@ -1,0 +1,189 @@
+<!doctype html>
+<html lang="en">
+
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>VESTIGE — The New Way To Antique</title>
+  <meta name="description" content="VESTIGE — Editorial 3D artifact archive and interactive model viewer." />
+
+  <!-- Design system typography: Cormorant Garamond & Inter & All Type Is Ai Generated-->
+  <link rel="preconnect" href="https://fonts.googleapis.com" />
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin />
+  <link
+    href="https://fonts.googleapis.com/css2?family=Cormorant+Garamond:ital,wght@0,400;0,500;0,600;1,400&family=Inter:wght@400;500&display=swap"
+    rel="stylesheet" />
+
+  <link rel="stylesheet" href="./styles.css" />
+</head>
+
+<body>
+  <!-- Minimal Editorial Header -->
+  <header class="site-header">
+    <div class="header-inner">
+      <a href="#page-company" class="brand-mark" id="nav-brand">VESTIGE</a>
+      <nav class="site-nav" aria-label="Primary navigation">
+        <a href="#page-company">Company</a>
+        <a href="#page-about">About</a>
+        <a href="#page-features-title">Features</a>
+        <a href="#page-explore-title">Explore</a>
+        <a href="#page-viewer">Viewer</a>
+      </nav>
+    </div>
+  </header>
+
+  <main class="page-flow">
+    <!-- 1. COMPANY INTRO (Left Row 1 & 2): Click or wait 3s for subtext fade-in -->
+    <section id="page-company" class="full-page page-title-card is-interactive" tabindex="0"
+      aria-label="Company introduction">
+      <div class="title-card-inner">
+        <span class="eyebrow" id="hero-code">ARC-36691-001</span>
+        <h1 class="display-title" id="hero-brand">VESTIGE</h1>
+
+        <div class="company-subtext" id="company-subtext" aria-hidden="true">
+          <p class="tagline-subtitle" id="tagline-text">The New Way To Antique</p>
+          <p class="established-note" id="established-text">
+            Est. 2026 — Digital Archival &amp; Provenance Studio
+          </p>
+          <p class="lead-copy" id="hero-description">
+            Preserving historical craftsmanship in high-resolution spatial detail. Inspect form, patina, and joinery
+            from any angle.
+          </p>
+          <a href="#page-about" class="text-link">Continue to About</a>
+        </div>
+      </div>
+    </section>
+
+    <!-- 2. ABOUT SECTION (Left Row 3): About text + Framed 3D Item ("FEATURES MODEL") -->
+    <section id="page-about" class="full-page" aria-label="About Vestige">
+      <div class="split-layout">
+        <div class="about-panel">
+          <h2 class="section-heading" id="about-title">ABOUT</h2>
+          <div id="about-paragraphs" class="body-copy">
+            <!-- Populated from data.json -->
+          </div>
+        </div>
+
+        <div class="model-frame model-frame-labeled">
+          <model-viewer id="model-about" src="3D-36691-001.glb" poster="poster.webp" alt="Featured 3D antique artifact"
+            camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="0" rotation-per-second="12deg"
+            min-camera-orbit="auto 0deg auto" max-camera-orbit="auto 180deg auto" tone-mapping="neutral"
+            shadow-intensity="0.6" camera-orbit="-35deg 75deg 105%" interaction-prompt="none">
+            <div class="progress-bar hide" slot="progress-bar">
+              <div class="update-bar"></div>
+            </div>
+          </model-viewer>
+          <div class="frame-caption" id="about-card-label">FEATURES MODEL</div>
+        </div>
+      </div>
+    </section>
+
+    <!-- 3. FEATURES TITLE CARD (Left Row 4): Click to transition to Feature Breakdowns -->
+    <section id="page-features-title" class="full-page page-title-card is-interactive" tabindex="0" role="button"
+      aria-label="Features — click to view feature breakdown">
+      <div class="title-card-inner">
+        <span class="eyebrow">02 / Archival Study</span>
+        <h2 class="display-title" id="features-title">Features</h2>
+        <p class="card-cue">Click to enter Feature Breakdown</p>
+      </div>
+    </section>
+
+    <!-- 4a. FEATURE BREAKDOWN I (Right Row 1): 3D Item Left | Feature Breakdown Right -->
+    <section id="page-breakdown-1" class="full-page" aria-label="Primary feature breakdown">
+      <div class="split-layout">
+        <div class="model-frame">
+          <model-viewer id="model-primary" src="3D-36691-001.glb" poster="poster.webp" alt="Primary 3D antique artifact"
+            camera-controls touch-action="pan-y" auto-rotate auto-rotate-delay="0" rotation-per-second="12deg"
+            min-camera-orbit="auto 0deg auto" max-camera-orbit="auto 180deg auto" tone-mapping="neutral"
+            shadow-intensity="0.6" camera-orbit="25deg 75deg 105%" interaction-prompt="none">
+            <div class="progress-bar hide" slot="progress-bar">
+              <div class="update-bar"></div>
+            </div>
+          </model-viewer>
+        </div>
+
+        <div class="breakdown-panel">
+          <h2 class="section-heading" id="breakdown-1-title">Feature Breakdown</h2>
+          <ul class="breakdown-list" id="breakdown-1-list">
+            <!-- Populated from data.json -->
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- 4b. FEATURE BREAKDOWN II (Right Row 2): Feature Breakdown Left | 3D Item Right -->
+    <section id="page-breakdown-2" class="full-page" aria-label="Secondary feature breakdown">
+      <div class="split-layout split-reverse">
+        <div class="breakdown-panel">
+          <h2 class="section-heading" id="breakdown-2-title">Feature Breakdown</h2>
+          <ul class="breakdown-list" id="breakdown-2-list">
+            <!-- Populated from data.json -->
+          </ul>
+        </div>
+
+        <div class="model-frame">
+          <model-viewer id="model-secondary" src="3D-36691-001.glb" poster="poster.webp"
+            alt="Secondary detail view of 3D antique artifact" camera-controls touch-action="pan-y" auto-rotate
+            auto-rotate-delay="0" rotation-per-second="12deg" min-camera-orbit="auto 0deg auto"
+            max-camera-orbit="auto 180deg auto" tone-mapping="neutral" shadow-intensity="0.6"
+            camera-orbit="60deg 72deg 98%" interaction-prompt="none">
+            <div class="progress-bar hide" slot="progress-bar">
+              <div class="update-bar"></div>
+            </div>
+          </model-viewer>
+        </div>
+      </div>
+    </section>
+
+    <!-- 5. EXPLORE MODEL TITLE CARD (Right Row 3): Click to transition into Model Viewer -->
+    <section id="page-explore-title" class="full-page page-title-card is-interactive" tabindex="0" role="button"
+      aria-label="Explore Model — click to open the interactive model viewer">
+      <div class="title-card-inner">
+        <span class="eyebrow">03 / Interactive Inspection</span>
+        <h2 class="display-title" id="explore-title">Explore Model</h2>
+        <p class="card-cue">Click to enter Welcome To Model Viewer</p>
+      </div>
+    </section>
+
+    <!-- 6. WELCOME TO MODEL VIEWER (Right Row 4): 3D Item in blankspace Left | Welcome & Controls Right -->
+    <section id="page-viewer" class="full-page" aria-label="Welcome to Model Viewer">
+      <div class="split-layout">
+        <div class="model-blankspace">
+          <model-viewer id="model-main" src="3D-36691-001.glb" poster="poster.webp"
+            alt="Interactive open-space 3D antique artifact" ar ar-modes="webxr scene-viewer quick-look" camera-controls
+            touch-action="pan-y" auto-rotate auto-rotate-delay="0" rotation-per-second="15deg"
+            min-camera-orbit="auto 0deg auto" max-camera-orbit="auto 180deg auto" tone-mapping="neutral"
+            shadow-intensity="0.7" camera-orbit="0deg 78deg 105%">
+            <div class="progress-bar hide" slot="progress-bar">
+              <div class="update-bar"></div>
+            </div>
+            <button slot="ar-button" id="ar-button" class="btn-primary ar-trigger">
+              View in your space
+            </button>
+          </model-viewer>
+        </div>
+
+        <div class="welcome-panel">
+          <h2 class="section-heading" id="viewer-title">Welcome To Model Viewer</h2>
+          <p class="body-copy" id="viewer-description">
+            Interact freely with the artifact in open space. Drag to orbit, scroll to zoom, or use the controls below to
+            inspect the piece at your own pace.
+          </p>
+        </div>
+      </div>
+    </section>
+  </main>
+
+  <footer class="site-footer">
+    <div class="footer-inner">
+      <span>VESTIGE — Archival Study No. 001</span>
+      <span>Curated Digital Provenance</span>
+    </div>
+  </footer>
+
+  <!-- Loads <model-viewer> for browsers -->
+  <script type="module" src="https://ajax.googleapis.com/ajax/libs/model-viewer/4.4.0/model-viewer.min.js"></script>
+  <script src="./script.js"></script>
+</body>
+
+</html>

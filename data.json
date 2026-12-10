@@ -1,0 +1,123 @@
+{
+  "brand": {
+    "name": "VESTIGE",
+    "tagline": "The New Way To Antique",
+    "established": "Est. 2026 — Digital Archival & Provenance Studio",
+    "heroDescription": "Preserving historical craftsmanship in high-resolution spatial detail. Inspect form, patina, and joinery from any angle.",
+    "artifactCode": "ARC-36691-001",
+    "artifactTitle": "Archival Study No. 001"
+  },
+  "breakdownPrimary": {
+    "title": "Feature Breakdown",
+    "items": [
+      {
+        "id": "form",
+        "label": "01. Silhouette & Proportion",
+        "detail": "Balanced classical proportions captured at sub-millimeter photogrammetry precision.",
+        "orbit": "25deg 75deg 105%"
+      },
+      {
+        "id": "surface",
+        "label": "02. Patina & Surface",
+        "detail": "Authentic aged finish preserving subtle wear, grain, and natural tonal variation.",
+        "orbit": "-45deg 68deg 95%"
+      },
+      {
+        "id": "craft",
+        "label": "03. Structural Craft",
+        "detail": "Traditional assembly details documented without physical handling or restoration.",
+        "orbit": "135deg 80deg 105%"
+      },
+      {
+        "id": "provenance",
+        "label": "04. Archival Provenance",
+        "detail": "Cataloged with verified dimensions, origin notes, and conservation history.",
+        "orbit": "0deg 90deg 115%"
+      }
+    ]
+  },
+  "breakdownSecondary": {
+    "title": "Feature Breakdown",
+    "items": [
+      {
+        "id": "lighting",
+        "label": "Neutral Museum Lighting",
+        "detail": "Calibrated tone mapping reveals true material color without harsh reflections.",
+        "orbit": "60deg 72deg 98%"
+      },
+      {
+        "id": "geometry",
+        "label": "True-Scale Geometry",
+        "detail": "Modeled to exact physical dimensions for accurate spatial and AR placement.",
+        "orbit": "-110deg 75deg 102%"
+      },
+      {
+        "id": "inspection",
+        "label": "Non-Invasive Study",
+        "detail": "Examine delicate undersides and recessed details safely in digital space.",
+        "orbit": "180deg 60deg 110%"
+      }
+    ]
+  },
+  "about": {
+    "title": "ABOUT",
+    "paragraphs": [
+      "Vestige bridges traditional antique curation with quiet digital preservation. Each object in our collection is digitized using neutral lighting and museum-grade archival standards.",
+      "Designed for collectors, historians, and studios, our viewer lets you study authentic patina and form without glass cases or travel."
+    ],
+    "cardLabel": "FEATURES MODEL"
+  },
+  "explore": {
+    "title": "Explore Model",
+    "subtitle": "Select an archival camera study or search notes to inspect specific details of the artifact.",
+    "presets": [
+      {
+        "id": "front",
+        "name": "Front Elevation",
+        "orbit": "0deg 78deg 105%",
+        "note": "Primary gallery view showing overall symmetry and stance."
+      },
+      {
+        "id": "profile",
+        "name": "Side Profile",
+        "orbit": "90deg 75deg 105%",
+        "note": "Lateral contour highlighting depth, curvature, and shadow line."
+      },
+      {
+        "id": "detail",
+        "name": "Close Detail",
+        "orbit": "-35deg 65deg 78%",
+        "note": "Tight framing focused on surface texture and fine workmanship."
+      },
+      {
+        "id": "elevated",
+        "name": "Elevated Overview",
+        "orbit": "40deg 45deg 115%",
+        "note": "Three-quarter upper angle revealing top planes and proportions."
+      }
+    ]
+  },
+  "features": {
+    "title": "Features",
+    "viewerTitle": "Welcome To Model Viewer",
+    "viewerDescription": "Interact freely with the artifact in open space. Drag to orbit, scroll to zoom, or use the controls below to inspect the piece at your own pace.",
+    "capabilities": [
+      {
+        "title": "360° Smooth Orbit",
+        "description": "Fluid touch and mouse navigation around every axis."
+      },
+      {
+        "title": "Curated Camera Presets",
+        "description": "Jump directly to documented archival angles."
+      },
+      {
+        "title": "Spatial AR Preview",
+        "description": "Place the true-scale artifact in your own room on supported devices."
+      },
+      {
+        "title": "Restrained Presentation",
+        "description": "Zero visual clutter so craftsmanship remains the sole focus."
+      }
+    ]
+  }
+}
